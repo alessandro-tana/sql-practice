@@ -1,0 +1,31 @@
+id_cliente,nome,cognome,email,citta,data_iscrizione
+1,Marco,Sala,marco.sala@example.com,Lissone,2025-01-24
+2,Giulia,Ricci,giulia.ricci@example.com,Vimercate,2025-04-05
+3,Luca,Fumagalli,luca.fumagalli@example.com,Lissone,2025-11-24
+4,Sara,Perego,sara.perego@example.com,Cesano Maderno,2025-02-19
+5,Andrea,Conti,andrea.conti@example.com,Monza,2025-01-03
+6,Chiara,Colombo,,Vimercate,2025-09-20
+7,Matteo,Rossi,matteo.rossi@example.com,Cesano Maderno,2025-04-23
+8,Elena,Sala,elena.sala@example.com,Cesano Maderno,2025-07-08
+9,Davide,Mariani,davide.mariani@example.com,,2025-10-09
+10,Francesca,Cattaneo,francesca.cattaneo@example.com,Monza,2025-03-23
+11,Simone,Conti,simone.conti@example.com,Milano,2025-05-05
+12,Martina,Colombo,,Milano,2025-02-03
+13,Paolo,Conti,paolo.conti@example.com,Lissone,2025-06-28
+14,Alice,Galli,alice.galli@example.com,Concorezzo,2025-05-26
+15,Stefano,Rossi,stefano.rossi@example.com,Cinisello Balsamo,2025-09-04
+16,Valentina,Perego,valentina.perego@example.com,Brugherio,2025-02-18
+17,Giorgio,Ricci,giorgio.ricci@example.com,Concorezzo,2025-06-19
+18,Federica,Colombo,,,2025-12-03
+19,Riccardo,Rossi,riccardo.rossi@example.com,Vimercate,2025-05-03
+20,Silvia,Radaelli,silvia.radaelli@example.com,Vimercate,2025-02-13
+21,Fabio,Ricci,fabio.ricci@example.com,Cinisello Balsamo,2025-11-27
+22,Laura,Galli,laura.galli@example.com,Desio,2025-06-12
+23,Nicola,Colombo,nicola.colombo@example.com,Seregno,2025-12-22
+24,Elisa,Sala,,Lissone,2025-10-21
+25,Daniele,Ferrari,daniele.ferrari@example.com,Cesano Maderno,2025-12-08
+26,Anna,Ferrari,anna.ferrari@example.com,Cinisello Balsamo,2025-07-09
+27,Gabriele,Perego,gabriele.perego@example.com,,2025-11-23
+28,Irene,Villa,irene.villa@example.com,Vimercate,2025-11-11
+29,Tommaso,Radaelli,tommaso.radaelli@example.com,Monza,2025-04-27
+30,Beatrice,Rossi,,Milano,2025-07-09

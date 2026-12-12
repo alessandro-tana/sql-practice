@@ -1,0 +1,16 @@
+id_prodotto,nome,categoria,prezzo
+1,Mouse wireless,Informatica,19.9
+2,Tastiera meccanica,Informatica,79.0
+3,Monitor 24 pollici,Informatica,129.0
+4,Webcam HD,Informatica,39.5
+5,Cuffie bluetooth,Audio,59.9
+6,Altoparlante portatile,Audio,34.9
+7,Microfono USB,Audio,69.0
+8,Zaino porta PC,Accessori,44.0
+9,Hub USB-C,Accessori,27.5
+10,Cavo HDMI 2m,Accessori,9.9
+11,Lampada da scrivania,Casa,24.9
+12,Sedia ergonomica,Casa,189.0
+13,Power bank 20000,Accessori,32.0
+14,SSD esterno 1TB,Informatica,99.0
+15,Supporto per laptop,Accessori,29.9
